@@ -4,7 +4,8 @@ facts-record is the form of a record: the line every producer of the facts
 family prints, such as [hostfacts](https://github.com/zinrai/hostfacts),
 and [facts-inventory](https://github.com/zinrai/facts-inventory) receives.
 It is [record.schema.json](record.schema.json) (JSON Schema 2020-12), the
-contract, and a Go package that carries it.
+contract, and a Go package that carries it. Why the family is built this
+way is in [facts-design](https://github.com/zinrai/facts-design).
 
 A record is one kind of facts about one host:
 
